@@ -1,0 +1,181 @@
+{
+  "cookies": [
+    {
+      "name": "__Host-next-auth.csrf-token",
+      "value": "03fc6775e159c3a424fc15b465d8bdd373b7ff68ba79892a67a9fe5a0535e2d4%7Cadf9667d45fe2c95c08ee0b4369e12d0654dc60b05fa7e001828a36584c0bed0",
+      "domain": "staging.mediscan.ai",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "li_sugr",
+      "value": "32b1e67c-e39b-40d0-8533-fcf8ffa802d6",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1773946432.360575,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&177a1500-18a7-41de-8cc9-53aade04e3b8\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1797706432.360846,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=VGST04:s=V:r=V:a=V:p=V:g=3688:u=1:x=1:i=1766170427:t=1766256827:v=2:sig=AQEth8cqI3Y6MPaM_3b7NYRbyrosQQT3\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1766256831.23681,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "UserMatchHistory",
+      "value": "AQKyJExVJfxsNgAAAZs39gKjIanH2syZfXHnI7Bwbcy4x91V3stKKwekOflzEhaEEK2yY9tmCEdU2Q",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1768762431.465683,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AnalyticsSyncHistory",
+      "value": "AQJpL67O1beNTQAAAZs39gKjP1RjF3r_aFDU6eu7Ibn1Xsa4US9YDzeEl1kWV0kE0QxSz2pzypI3crGd4-cu3g",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1768762431.465721,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bscookie",
+      "value": "\"v=1&2025121918534854dde617-552b-411b-8700-be62ba294564AQELC-3Tjc0QQqcpA04otjsSv9u2tAUC\"",
+      "domain": ".www.linkedin.com",
+      "path": "/",
+      "expires": 1797706432.734265,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.181664306.1766170431.1306160535.1766170432.1766170432",
+      "domain": ".mediscan.ai",
+      "path": "/",
+      "expires": 1773946431,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUmD_OR7xAflnM2hT0Y9rxgUfDJBGSao5bHlAheEnZj3z7DoqoE0GAHONWTE",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1800730432.697312,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "m",
+      "value": "f8fe4bb7-7b5e-48c7-9138-24055ffb984bba8af1",
+      "domain": "m.stripe.com",
+      "path": "/",
+      "expires": 1800730433.777245,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__stripe_mid",
+      "value": "7a229769-0525-4ada-bb05-0d8f408d0ddd7f03dd",
+      "domain": ".staging.mediscan.ai",
+      "path": "/",
+      "expires": 1797706433,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__stripe_sid",
+      "value": "135f271f-fd50-46d1-b7f2-98b1240c103663f297",
+      "domain": ".staging.mediscan.ai",
+      "path": "/",
+      "expires": 1766172233,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "__Secure-next-auth.callback-url",
+      "value": "https%3A%2F%2Fstaging.mediscan.ai%2Fsignin",
+      "domain": "staging.mediscan.ai",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-next-auth.session-token",
+      "value": "eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..T5Sit2VjhWTfWzyJ.Oc5CpbxT4kovTmR-dvMVVaE41TN8600JD2tkue3SGOPpfCZ2m_ClS6OJGXiJc0lBVgagCy6Qsv9GHYBA3s_e8VG2hDCTWmAxy59HSKNXFDp5esX3XxXvDtIYQLLt-c4Z4RwoeEIwXLsmAMOW-x7rqk2BrhJIH4zIOrg0EQYyaPQuKN2bqh-Il57RNn87fYX-i5XzcsnYhEmsgup9xWY9PgRiDVPJvklLU4pKVBMEFDkrehgKnYaT2L7yHcpyUChPgGis2ZclGoFY5OKJIBL3X3U8up__MGtHu8BFb8CF7muYhBXadCPBnfhud6Gf2mhAFHY8SJV0CBWuk74-Wk1M0DYmCPjCDf0qMmC9XbExuJ4iBf7JxngmLnrJlW_cvnEmEqu9gXGb0Km77r5cSJFP82IIf9WLm8ZgRRR8nsYXkvzRgy0LD8w46UUoDgq061FjickuvO9ZgvC5evIQHGY6kVTgRvREaFmRct_c4U3Iy1tpPLwKXQYAfTxaAP0qPSOiB7oy3FHfJmykx2FhhZG2tsOvdHchSKKhGKgrU0yCBBD-0Q0FqNjiGSB8yHy8POE6Fb0N-EKNLWPU8ZXULrjIOQQ5YcvahdnzNTHo7QB-DSQp-NTLah6OVl_QsLseJ0gGLH4auOCvt5ZSx_k9DRQNhHTp1Nv7uegiWFTQtDUpOvpRtfNZRxU839Owcp6AzvR7C6Mvw5sTWPqau5pNOu3ryk_yCQeYQInHnSTX17J_R9PMpU1CEu3s74DNZ3FYv075kwkEgKn8TbF7KmEuw3ol5C4Jo16HWqfsfntjWnbCmucDFi4XQhvM9_1E492njXXtidWGmuIGADUeVU1GjY66TlfmJ5gC6F5R_3SsIQYOD6I2Gti66iKRPVwiCVjW8In5M7khvDbSobGiGfcP2Obhnc0FhYzO21AhAJr-HGXH_XcwKJ5g7v0y6w7JwvqXqkAwtgG2rWrhpPrqs91GPKLsUKFX_dBQUo7FofaI2CV8GMI_ggzPDRCwKTqZKHd1R8nwVvIM9GXaIneX5HoZ8kughCQMxJb2LJFMS5D2EB3ChKk8HOn3ZsMKSOO1vuyHThFzxXSoyGwY_YlzLryCRH_DRP-DmrkWtAukUv7klb5QKPcQoho2sC-rYw69rX5Z0jjEnDe1elwkcHwbNT6kxQ2wvf4GCtbQglO46W2mpzn0YnzBS06c_2AO_9V10bhb7Qq3LfAibkxWG-dCM1njM6RBiG_kfp5TaendYtbZFJyh8r5Y1OrmIUK4O6KemXv3huymJS9ZaduPU5JyAKECU1AHpRKPBSEGtNIU9Vtp4XVs8z6SjsDoPs0BcQqTplVjveatpjzxYmFepnbSsQntik8Aq6AhV8UiX4R1ivPbLQMzWeZBYv0TCAXfmCNL8so05N_yG2ayPav_1DlDAC1dT5E8eQtpveETk33gFRBG-sqpGwnOWWAPX2jaT6UYMIp2pqnMayRxCB1NU6pZ0rE0KCnk5ukYz537MD8CSbgQbYwVd6j8exkH8HC0uyX2Sjob0Xc_lDVd50L8VPziOxKAKrYxpjEF01pq276iP0tcIiLRpnJ1M3zVWTPWCa7UvlrM-7ksCPmksR2JNYazdWUg9IfiKFvG1kBpJuknE7KY5jvhz1SvSJo.lm1nT-W-Icm3twfvXRhGvg",
+      "domain": "staging.mediscan.ai",
+      "path": "/",
+      "expires": 1768762434.52576,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ph_phc_N6GVMaAbpYV4lPlcYPpNvw3SnJaMDGpMYdBqDOED837_posthog",
+      "value": "%7B%22distinct_id%22%3A%22cb8412c1e5%22%2C%22%24sesid%22%3A%5B1766170434930%2C%22019b37f6-0c49-728e-99c5-fcf9efdc755c%22%2C1766170430537%5D%7D",
+      "domain": ".mediscan.ai",
+      "path": "/",
+      "expires": 1797706434,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://staging.mediscan.ai",
+      "localStorage": [
+        {
+          "name": "nextauth.message",
+          "value": "{\"event\":\"session\",\"data\":{\"trigger\":\"getSession\"},\"timestamp\":1766170430}"
+        },
+        {
+          "name": "ph_phc_N6GVMaAbpYV4lPlcYPpNvw3SnJaMDGpMYdBqDOED837_posthog",
+          "value": "{\"distinct_id\":\"cb8412c1e5\",\"$device_id\":\"019b37f6-0c10-7899-a5f8-f1a551f10dd5\",\"$user_state\":\"identified\",\"$sesid\":[1766170434930,\"019b37f6-0c49-728e-99c5-fcf9efdc755c\",1766170430537],\"$client_session_props\":{\"sessionId\":\"019b37f6-0c49-728e-99c5-fcf9efdc755c\",\"props\":{\"initialPathName\":\"/signin\",\"referringDomain\":\"$direct\"}},\"$active_feature_flags\":[\"accident-mate-integration-nonprod\",\"enable-normalization-test\",\"selective-consolidation-resummarize\",\"payments\",\"source-viewer\",\"accident-mate-integration-prod\",\"enable-checkStuckFiles-cronjob\",\"custom-categories\",\"doc-ai-ocr\",\"use-consolidated-report-schema\",\"use-metric-system-for-charts\",\"mistral-ocr-test\",\"grouping-filtering\",\"deposition-summaries\",\"mistral-ocr\",\"scrunched-split\",\"text-based-split\",\"toggle-chronological-sort\",\"show-promo-code\",\"viewer-organize-mode\",\"compress_pdf\",\"duplicate-pages-viewer\"],\"$enabled_feature_flags\":{\"eu-date-format\":false,\"page-numbers-in-docx\":false,\"fine-tune-split\":false,\"accident-mate-integration-nonprod\":true,\"enable-normalization-test\":true,\"remedy-format-docx\":false,\"page-numbers-in-ui\":false,\"selective-consolidation-resummarize\":true,\"payments\":true,\"source-viewer\":true,\"source-editor\":false,\"verbose-date-format\":false,\"accident-mate-integration-prod\":true,\"newline-fields\":false,\"enable-checkStuckFiles-cronjob\":true,\"custom-categories\":true,\"custom-record-type-order\":false,\"doc-ai-ocr\":true,\"file-upload-date\":false,\"separate-summary-fields\":false,\"use-consolidated-report-schema\":true,\"use-metric-system-for-charts\":true,\"upload-selection\":false,\"more-summary-categories\":false,\"mistral-ocr-test\":true,\"grouping-filtering\":true,\"deposition-summaries\":true,\"mistral-ocr\":true,\"patient_name_in_email\":false,\"scrunched-split\":true,\"text-based-split\":true,\"toggle-chronological-sort\":true,\"free-team-id\":false,\"show-promo-code\":true,\"AI_Record_Disclosure\":false,\"uk-date-format\":false,\"viewer-organize-mode\":true,\"compress_pdf\":true,\"duplicate-pages-viewer\":true,\"mediviews-tab\":false,\"export-wo-dupes\":false},\"$feature_flag_payloads\":{\"use-consolidated-report-schema\":\"true\",\"duplicate-pages-viewer\":\"true\"},\"$session_recording_enabled_server_side\":true,\"$console_log_recording_enabled_server_side\":true,\"$session_recording_network_payload_capture\":{\"capturePerformance\":{\"network_timing\":true,\"web_vitals\":false,\"web_vitals_allowed_metrics\":null}},\"$session_recording_canvas_recording\":{},\"$autocapture_disabled_server_side\":false,\"$user_id\":\"cb8412c1e5\",\"$stored_person_properties\":{\"email\":\"sneha@mediscan.ai\",\"stage\":\"staging\"},\"$flag_call_reported\":{\"duplicate-pages-viewer\":[\"true\"],\"source-viewer\":[\"true\"],\"source-editor\":[\"false\"],\"viewer-organize-mode\":[\"true\"],\"hidden-summaries\":[\"undefined\"],\"uk-date-format\":[\"false\"],\"eu-date-format\":[\"false\"],\"grouping-filtering\":[\"false\"],\"custom-record-type-order\":[\"false\"],\"mediviews-tab\":[\"false\"],\"remedy-format-docx\":[\"false\"],\"separate-summary-fields\":[\"false\"],\"file-upload-date\":[\"false\"]}}"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":1,\"timeouts\":0,\"creationTimeMs\":1766170430698},\"expires\":1773946430698}}"
+        },
+        {
+          "name": "persistentUIState",
+          "value": "{\"sideNavSize\":\"wide\",\"containerPercent\":65,\"viewedExportBadges\":{},\"cases_table_state\":{\"793799746c\":{\"hiddenColumns\":[],\"columnOrder\":[\"created\",\"pageCount\",\"demographic.claimNumber\",\"users\"],\"columnWidths\":{}}},\"casesTableColumnWidths\":{},\"caseFilterSettings\":{},\"viewModes\":{}}"
+        },
+        {
+          "name": "li_adsId",
+          "value": "f1526d97-0cb0-4fed-b3dd-8a8163f597f2"
+        }
+      ]
+    }
+  ]
+}
